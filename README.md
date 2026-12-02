@@ -27,3 +27,12 @@ A CRUD website for a pet shop, made with Node.js, Express and SQLite.
 
 ## Author
 Your Name
+
+## CRUD Testing
+
+All five CRUD routes were tested successfully:
+- GET all pets
+- GET one pet by ID
+- POST a new pet
+- PUT to update a pet
+- DELETE a pet
